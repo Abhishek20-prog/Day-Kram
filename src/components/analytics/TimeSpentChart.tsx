@@ -80,7 +80,10 @@ export default function TimeSpentChart() {
                 borderRadius: 12,
                 fontSize: 12,
               }}
-              formatter={(value: number) => [`${value} hrs`, 'Time']}
+              formatter={(value): [string, string] => [
+                `${Number(value ?? 0)} hrs`,
+                'Time',
+              ]}
             />
             <Legend />
             <Bar
